@@ -1,3 +1,3 @@
 Welcome to the testguru wiki!
 
-![](http://gauzeee.ru/img/diagram.png)
+![](http://gauzeee.ru/img/er-diagram.png)
